@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B1B20"/>
+      <stop offset="100%" stop-color="#C41E24"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <g transform="translate(256,256) scale(1.8) translate(-256,-216)">
+    <g filter="url(#glow)">
+      <path d="M256 100 L272 200 L372 216 L272 232 L256 332 L240 232 L140 216 L240 200 Z" fill="url(#star)"/>
+    </g>
+
+    <g opacity="0.6">
+      <circle cx="256" cy="216" r="6" fill="white"/>
+    </g>
+
+    <g opacity="0.35" fill="none" stroke="white" stroke-width="1.5">
+      <circle cx="256" cy="216" r="48"/>
+      <circle cx="256" cy="216" r="88"/>
+    </g>
+
+    <g opacity="0.5" fill="white">
+      <circle cx="208" cy="216" r="3.5"/>
+      <circle cx="304" cy="216" r="3.5"/>
+      <circle cx="256" cy="168" r="3.5"/>
+      <circle cx="256" cy="264" r="3.5"/>
+      <circle cx="222" cy="182" r="2.5"/>
+      <circle cx="290" cy="182" r="2.5"/>
+      <circle cx="222" cy="250" r="2.5"/>
+      <circle cx="290" cy="250" r="2.5"/>
+    </g>
+
+    <g opacity="0.2" stroke="white" stroke-width="1">
+      <line x1="256" y1="216" x2="208" y2="216"/>
+      <line x1="256" y1="216" x2="304" y2="216"/>
+      <line x1="256" y1="216" x2="256" y2="168"/>
+      <line x1="256" y1="216" x2="256" y2="264"/>
+      <line x1="256" y1="216" x2="222" y2="182"/>
+      <line x1="256" y1="216" x2="290" y2="182"/>
+      <line x1="256" y1="216" x2="222" y2="250"/>
+      <line x1="256" y1="216" x2="290" y2="250"/>
+    </g>
+  </g>
+</svg>
